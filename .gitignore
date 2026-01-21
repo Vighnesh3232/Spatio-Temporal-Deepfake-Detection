@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+
+# Training artifacts
+checkpoints/
+cache_ffpp/
+runs/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
