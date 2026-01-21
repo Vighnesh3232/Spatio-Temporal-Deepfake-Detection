@@ -1,4 +1,4 @@
-\# Spatio-Temporal Graph-Based Deepfake Detection Using Temporal Face Dynamics
+# Spatio-Temporal Graph-Based Deepfake Detection Using Temporal Face Dynamics
 
 
 
@@ -8,21 +8,21 @@ temporal face dynamics and spatio-temporal feature learning.
 
 
 
-\## Key Contributions
+## Key Contributions
 
-\- Face-based temporal clip extraction using MTCNN
+- Face-based temporal clip extraction using MTCNN
 
-\- Spatio-temporal CNN (FGSTCN) backbone
+- Spatio-temporal CNN (FGSTCN) backbone
 
-\- Temporal consistency \& drift analysis
+- Temporal consistency \& drift analysis
 
-\- Cached face pipeline for efficient training
+- Cached face pipeline for efficient training
 
-\- Streamlit-based real-time inference dashboard
+- Streamlit-based real-time inference dashboard
 
 
 
-\## Project Structure
+## Project Structure
 
 src/ - core model, dataset, loss and utilities
 
@@ -36,13 +36,13 @@ streamlit\_app/ - interactive demo
 
 
 
-\## How to Train
+## How to Train
 
 ```bash
 
 python train.py
 
-
+```
 
 
 
@@ -51,7 +51,7 @@ python train.py
 ```bash
 
 python train.py
-
+```
 
 
 Status
